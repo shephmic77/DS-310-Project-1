@@ -4,7 +4,7 @@ Regression modeling for a Penn State Kaggle competition using feature engineerin
 
 **Final result:** Team 9 placed **1st** with a private leaderboard MSE of **2058.85426**.
 
-[Competition and leaderboard](https://www.kaggle.com/competitions/ds-310-fall-2026-project-1) · [Notebook](analysis/regression_analysis.ipynb) · [Report](report/regression_report.pdf)
+[Competition and leaderboard](https://www.kaggle.com/competitions/ds-310-fall-2026-project-1) · [Notebook](analysis/regression_analysis.ipynb) · [Report](report/regression_report.pdf) · [Portfolio project card](https://michael-shepherd.vercel.app/?project=kaggle)
 
 Completed for DS 310 at Penn State in Fall 2026.
 
